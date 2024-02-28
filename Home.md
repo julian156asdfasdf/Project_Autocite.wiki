@@ -9,6 +9,23 @@ Welcome to the Project_Autocite wiki!
  - The outcome is each raw file is processed into a (i) flattened tex file and (ii) a list of all references. This will be the input for the next processing step which constructs the training data (/EXTRACTED)
  - Next processing step will probably save data in something like /DATA.
 
+
+## optional
+
+ - Perhaps write out statistics about how many entries there are in each step to see if pruning is too aggressive.
+
+tabulate
+
+```python
+data = {'header1': ['bob', 'lis'], 'age': [14, 16]}
+import tabulate
+s = tabulate.tabulate(data, headers='keys')
+print(s)
+with open("output.txt", 'w') as f:
+   f.write(s)
+```
+
+
 beware of natbib!
 
 \cite
